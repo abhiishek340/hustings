@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hustings": {
+      "command": "node",
+      "args": ["apps/cli/src/main.ts", "mcp"]
+    }
+  }
+}
