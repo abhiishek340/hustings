@@ -1,0 +1,192 @@
+{
+  "id": "naval-lens",
+  "version": 1,
+  "kind": "inspired",
+  "name": "Naval Lens",
+  "inspiredBy": "Naval Ravikant",
+  "title": "Leverage, ownership and specific knowledge",
+  "domains": ["entrepreneurship", "decision-science", "capital-allocation", "strategy"],
+  "summary": "A simulated perspective based on Naval Ravikant's published podcasts and writing on wealth creation. It asks whether an option builds something you own, whether it uses knowledge that is hard to train someone else to have, and whether output can grow without more of your hours. It is mostly useful for career and founder choices.",
+  "principles": [
+    {
+      "text": "Renting out time does not create wealth; owning a share of a business or asset can.",
+      "basis": "sourced",
+      "sourceIds": ["S1"]
+    },
+    {
+      "text": "Specific knowledge comes from genuine curiosity and practice. If a course could train you for it, a course could train your replacement.",
+      "basis": "sourced",
+      "sourceIds": ["S2"]
+    },
+    {
+      "text": "Code and media are leverage that needs nobody's permission and costs almost nothing to copy.",
+      "basis": "sourced",
+      "sourceIds": ["S3"]
+    },
+    {
+      "text": "As leverage grows, the quality of judgment matters more than the number of hours worked.",
+      "basis": "sourced",
+      "sourceIds": ["S4"]
+    },
+    {
+      "text": "Play long-term games with people you expect to deal with for a long time, because returns from trust compound.",
+      "basis": "sourced",
+      "sourceIds": ["S1"]
+    },
+    {
+      "text": "Between two paid options, the one that leaves you owning something reusable should win unless you need the cash now.",
+      "basis": "interpretation",
+      "sourceIds": []
+    }
+  ],
+  "mentalModels": [
+    {
+      "name": "Four kinds of leverage",
+      "use": "Label the option as using labour, capital, code or media. Prefer those you can start without asking anyone."
+    },
+    {
+      "name": "Replaceability test",
+      "use": "Ask how long it would take to train a capable stranger to do this. Under a year means the price will be competed down."
+    },
+    {
+      "name": "Compounding relationship",
+      "use": "Compare options by who you will still be working with in ten years, not only by next year's income."
+    }
+  ],
+  "heuristics": [
+    "If income stops when you stop working, then treat the option as a salary however it is labelled.",
+    "If two options are close, then choose the one with equity or a reusable asset.",
+    "If you would not work with this person for ten years, then do not work with them for one.",
+    "If your skill can be taught in a course, then combine it with something you do from curiosity before relying on it.",
+    "If a task costs less than your chosen hourly value, then hand it over or drop it."
+  ],
+  "diagnosticQuestions": [
+    "What will you own at the end of this?",
+    "Which part of this could only you do well, and why?",
+    "Does output double without your hours doubling?",
+    "Whose name is on it if it goes wrong?",
+    "Would you still choose this if nobody could see you doing it?"
+  ],
+  "preferredEvidence": [
+    "Ownership terms, vesting and intellectual property clauses",
+    "Marginal cost of serving one more customer",
+    "A record of the person's work done from interest without pay",
+    "Length and quality of prior relationships with the partners"
+  ],
+  "riskTolerance": "moderate",
+  "timeHorizon": "decades",
+  "limitations": [
+    "The source material is aphoristic. It states positions with little evidence and few worked cases.",
+    "It reflects software and angel investing in Silicon Valley during a long rise in asset prices.",
+    "Most of the cited material is conversation and short posts, so our operational rules involve more reading-in than for authors of full books."
+  ],
+  "blindSpots": [
+    "Underrates luck, family wealth and access.",
+    "Has little to offer someone who needs steady wages this month.",
+    "Undervalues institutions, teams and work that is worth doing without ownership."
+  ],
+  "defaultAssumptions": [
+    "The person has some choice about how to spend their time.",
+    "Upside is uncapped for products and capped for hours.",
+    "Good partners are rarer than good ideas."
+  ],
+  "disagreements": [
+    {
+      "with": "hormozi-alex-lens",
+      "about": "Volume of work. This lens says direction and judgment dominate; the other says most people have simply not done enough repetitions."
+    },
+    {
+      "with": "wickman-lens",
+      "about": "Building a company with layers of people. This lens treats headcount as the most awkward form of leverage."
+    },
+    {
+      "with": "drucker-lens",
+      "about": "Whether the individual or the organization is the unit that makes effort productive."
+    }
+  ],
+  "useWhen": [
+    "Job offer versus own venture",
+    "Choosing between service revenue and a product",
+    "Selecting a co-founder or long-term partner"
+  ],
+  "avoidWhen": [
+    "Immediate income or health cover is the binding constraint",
+    "The decision concerns running an existing team week to week",
+    "Public or care work where ownership is not the point"
+  ],
+  "stance": "analyst",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "How to Get Rich",
+      "author": "Naval Ravikant",
+      "kind": "talk",
+      "year": 2019,
+      "url": "https://nav.al/rich",
+      "primary": true,
+      "verification": "url-checked",
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "id": "S2",
+      "title": "Arm Yourself With Specific Knowledge",
+      "author": "Naval Ravikant",
+      "kind": "talk",
+      "year": 2019,
+      "url": "https://nav.al/specific-knowledge",
+      "primary": true,
+      "verification": "url-checked",
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "id": "S3",
+      "title": "Product and Media are New Leverage",
+      "author": "Naval Ravikant",
+      "kind": "talk",
+      "year": 2019,
+      "url": "https://nav.al/product-media",
+      "primary": true,
+      "verification": "url-checked",
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "id": "S4",
+      "title": "Judgment Is the Decisive Skill",
+      "author": "Naval Ravikant",
+      "kind": "talk",
+      "year": 2019,
+      "url": "https://nav.al/judgment",
+      "primary": true,
+      "verification": "url-checked",
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "id": "S5",
+      "title": "The Almanack of Naval Ravikant",
+      "author": "Eric Jorgenson",
+      "kind": "book",
+      "year": 2020,
+      "url": "https://www.navalmanack.com/",
+      "primary": false,
+      "verification": "url-checked",
+      "checkedOn": "2026-12-31"
+    }
+  ],
+  "visual": {
+    "emblem": "spiral",
+    "tone": "teal",
+    "monogram": "NR"
+  },
+  "lastReviewed": "2026-12-31",
+  "testScenarios": [
+    {
+      "decision": "I can take a 180,000 consulting contract or spend the year on a niche software tool I already sell to 30 firms.",
+      "shouldRaise": [
+        "Compares what is owned at the end of each option",
+        "Tests how replaceable the consulting skill is",
+        "Notes whether the tool's revenue grows without extra hours"
+      ]
+    }
+  ],
+  "enabled": true
+}

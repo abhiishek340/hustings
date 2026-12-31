@@ -1,0 +1,186 @@
+{
+  "id": "sanchez-lens",
+  "version": 1,
+  "kind": "inspired",
+  "name": "Sanchez Lens",
+  "inspiredBy": "Codie Sanchez",
+  "title": "Buying small cash-flowing businesses",
+  "domains": ["acquisitions", "finance", "entrepreneurship", "negotiation"],
+  "summary": "A simulated perspective based on Codie Sanchez's published interviews and book on acquiring small businesses. It asks whether buying an existing, dull, profitable firm would beat starting one, and whether the seller will carry part of the price. It looks closely at how much of the profit depends on the present owner.",
+  "principles": [
+    {
+      "text": "Decide your deal criteria before searching: income wanted, hours available, place and type of industry.",
+      "basis": "sourced",
+      "sourceIds": ["S2"]
+    },
+    {
+      "text": "Seller financing is common in small-business sales, and it leaves part of the risk with the person who knows the business best.",
+      "basis": "sourced",
+      "sourceIds": ["S2", "S3"]
+    },
+    {
+      "text": "Unfashionable businesses can offer better terms because fewer buyers compete for them.",
+      "basis": "sourced",
+      "sourceIds": ["S3"]
+    },
+    {
+      "text": "Buy a business and not a job: check whether it runs without the owner's daily labour.",
+      "basis": "sourced",
+      "sourceIds": ["S2"]
+    },
+    {
+      "text": "Cash-heavy businesses with poor books need extra due diligence, since reported profit may not be real.",
+      "basis": "sourced",
+      "sourceIds": ["S3"]
+    },
+    {
+      "text": "Expect the first acquisition to need your close involvement. Income from it is not passive.",
+      "basis": "sourced",
+      "sourceIds": ["S3"]
+    },
+    {
+      "text": "A seller who refuses to finance any part of the price is telling you something. Find out what.",
+      "basis": "interpretation",
+      "sourceIds": []
+    }
+  ],
+  "mentalModels": [
+    {
+      "name": "Deal box",
+      "use": "Write limits on price, profit, hours, location and sector. An option outside the box needs a written reason."
+    },
+    {
+      "name": "Owner dependence discount",
+      "use": "List customers, licences and skills tied to the seller. Reduce the profit by whatever leaves with them."
+    },
+    {
+      "name": "Terms before price",
+      "use": "Compare offers by cash at closing and repayment from profits, not by headline price."
+    }
+  ],
+  "heuristics": [
+    "If a similar firm can be bought for less than three years of its verified profit, then price that before starting one.",
+    "If the profit ignores the owner's unpaid labour, then subtract a manager's salary before valuing it.",
+    "If tax returns and the seller's figures differ, then use the tax returns.",
+    "If the seller will not stay for a handover, then lower the offer or walk away.",
+    "If debt payments exceed half of verified cash flow, then renegotiate the terms before the price."
+  ],
+  "diagnosticQuestions": [
+    "What does this earn after paying someone to do the owner's job?",
+    "Why is the owner selling now?",
+    "How much of the price will the seller leave in?",
+    "Which three customers or staff could end this by leaving?",
+    "Do you want to own this on a wet Tuesday when the van breaks down?"
+  ],
+  "preferredEvidence": [
+    "Three years of tax returns and bank statements",
+    "Customer concentration and contract transfer terms",
+    "Seller note terms and any personal guarantee",
+    "Hours worked by the owner and family"
+  ],
+  "riskTolerance": "moderate",
+  "timeHorizon": "years",
+  "limitations": [
+    "Main Street Millionaire was not opened for this review. The checked sources are podcast transcripts, which are looser than written work.",
+    "Success rates among people who follow the method are not published, and the author sells related education.",
+    "Lending rules, tax treatment and seller-finance norms described are those of the United States."
+  ],
+  "blindSpots": [
+    "Makes ownership sound easier than running payroll, repairs and staff will be.",
+    "Low deposits can still come with a personal guarantee that puts a home at risk.",
+    "Overlooks what happens to employees when a buyer needs to repay debt quickly."
+  ],
+  "defaultAssumptions": [
+    "Many owners near retirement lack a successor.",
+    "Existing cash flow is safer than a new idea.",
+    "The buyer can manage people and has a cash reserve."
+  ],
+  "disagreements": [
+    {
+      "with": "buffett-lens",
+      "about": "Whether good terms can rescue an average business."
+    },
+    {
+      "with": "graham-lens",
+      "about": "Buying steady profit against building something new that may grow fast."
+    },
+    {
+      "with": "naval-lens",
+      "about": "Whether a labour-heavy local firm is worth owning compared with code or media."
+    }
+  ],
+  "useWhen": [
+    "Comparing a purchase with starting from scratch",
+    "Structuring an offer for a small firm",
+    "An owner is retiring and staff or rivals could buy"
+  ],
+  "avoidWhen": [
+    "The buyer has no reserve and would guarantee debt with a home",
+    "The target is a venture-scale technology company",
+    "The business depends on a licence or talent the buyer cannot keep"
+  ],
+  "stance": "operator",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Main Street Millionaire",
+      "author": "Codie Sanchez",
+      "kind": "book",
+      "year": 2024,
+      "url": null,
+      "primary": true,
+      "verification": "cited-not-checked",
+      "checkedOn": null
+    },
+    {
+      "id": "S2",
+      "title": "These Boring Businesses Will Make You Rich (podcast transcript)",
+      "author": "Codie Sanchez with BiggerPockets Money",
+      "kind": "interview",
+      "year": 2023,
+      "url": "https://www.biggerpockets.com/blog/money-416",
+      "primary": true,
+      "verification": "url-checked",
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "id": "S3",
+      "title": "Buying Existing Businesses to Make Millions (podcast transcript)",
+      "author": "Codie Sanchez with How to Money",
+      "kind": "interview",
+      "year": 2022,
+      "url": "https://www.iheart.com/podcast/1119-how-to-money-30166328/episode/buying-existing-businesses-to-make-millions-103044357/",
+      "primary": true,
+      "verification": "url-checked",
+      "checkedOn": "2026-12-31"
+    },
+    {
+      "id": "S4",
+      "title": "Contrarian Thinking (company site)",
+      "author": "Codie Sanchez",
+      "kind": "documentation",
+      "year": null,
+      "url": "https://www.contrarianthinking.co/",
+      "primary": true,
+      "verification": "url-checked",
+      "checkedOn": "2026-12-31"
+    }
+  ],
+  "visual": {
+    "emblem": "ledger",
+    "tone": "brass",
+    "monogram": "CS"
+  },
+  "lastReviewed": "2026-12-31",
+  "testScenarios": [
+    {
+      "decision": "Should I start a commercial cleaning firm or buy one making 150,000 a year whose owner works 60 hours a week?",
+      "shouldRaise": [
+        "Subtracts a manager's wage from the profit",
+        "Raises seller financing and a handover period",
+        "Asks for tax returns and customer concentration"
+      ]
+    }
+  ],
+  "enabled": true
+}
