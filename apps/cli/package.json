@@ -1,0 +1,15 @@
+{
+  "name": "@hustings/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "@hustings/core": "workspace:*",
+    "@hustings/engine": "workspace:*",
+    "@hustings/server": "workspace:*"
+  },
+  "bin": {
+    "hustings": "./src/main.ts"
+  }
+}
