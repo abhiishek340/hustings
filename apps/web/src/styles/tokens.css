@@ -1,0 +1,76 @@
+/* light-dark(light, dark). The theme toggle only changes color-scheme. */
+:root {
+  color-scheme: light dark;
+
+  --bg: light-dark(#efe8d9, #13161b);
+  --surface: light-dark(#f8f3e8, #1a1e25);
+  --raised: light-dark(#fffcf5, #222831);
+  --sunken: light-dark(#e6ddcb, #0e1115);
+  --ink: light-dark(#24211c, #eee7d8);
+  --ink-2: light-dark(#57503f, #b9b2a2);
+  --ink-3: light-dark(#6b6350, #9a9484);
+  --line: light-dark(#d5cab4, #2e353f);
+  --line-2: light-dark(#a89b80, #566070);
+  --field-line: light-dark(#8a7e65, #6d7787);
+
+  --copper: light-dark(#8c4517, #e09a63);
+  --copper-fill: light-dark(#8c4517, #d98b52);
+  --copper-fill-hover: light-dark(#73370f, #e8a06a);
+  --on-copper: light-dark(#fffaf0, #1b120a);
+  --copper-wash: light-dark(#f0dcc7, #33271f);
+
+  --good: light-dark(#3d6b2e, #97bf7c);
+  --warn: light-dark(#80590a, #dfb558);
+  --bad: light-dark(#a2301f, #ee8f7c);
+  --good-wash: light-dark(#e0e9d3, #222d20);
+  --warn-wash: light-dark(#f3e6c3, #322b1a);
+  --bad-wash: light-dark(#f6ddd4, #39221f);
+
+  /* Categorical, validated for both surfaces. Assigned to options by position, never by rank. */
+  --cat-1: light-dark(#a8541f, #cf7a3c);
+  --cat-2: light-dark(#00897a, #14a394);
+  --cat-3: light-dark(#96741a, #b9973a);
+  --cat-4: light-dark(#96437c, #b5659a);
+  --cat-5: light-dark(#557a2f, #6f9a4e);
+  --cat-6: light-dark(#2f62ad, #5a8bd6);
+
+  /* Advisor tones: printed ink colours, shared by portraits and medallions. */
+  --tone-copper: light-dark(#a5592a, #bd6f3d);
+  --tone-brass: light-dark(#8d6f22, #b1903f);
+  --tone-sage: light-dark(#5f7450, #7d9469);
+  --tone-slate: light-dark(#4d6076, #6d8299);
+  --tone-clay: light-dark(#97493c, #b36252);
+  --tone-plum: light-dark(#75486a, #936086);
+  --tone-teal: light-dark(#2d6f6c, #45908c);
+  --tone-sand: light-dark(#8a7452, #b39c76);
+
+  --serif: 'Brygada 1918 Variable', 'Iowan Old Style', Georgia, serif;
+  --sans: 'Instrument Sans Variable', system-ui, sans-serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  --t-xs: 0.8125rem;
+  --t-sm: 0.875rem;
+  --t-md: 1rem;
+  --t-lg: 1.1875rem;
+  --t-xl: 1.5rem;
+  --t-2xl: 2rem;
+  --t-3xl: clamp(2.1rem, 1.4rem + 2.4vw, 3.25rem);
+
+  --r: 3px;
+  --r-lg: 6px;
+  --page: 1240px;
+  --gutter: clamp(16px, 3vw, 40px);
+  --shadow: 0 1px 2px light-dark(#4a3d2214, #0006), 0 12px 32px light-dark(#4a3d2224, #0008);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root {
+  --rim: light-dark(#fdf5e4, #f0cfa3);
+  --stand: light-dark(#5b4a33, #3a2f25);
+  --print-ground: light-dark(#e4d9c2, #2a3039);
+}
