@@ -1,0 +1,17 @@
+{
+  "name": "Hustings",
+  "short_name": "Hustings",
+  "description": "Bring one decision. Hear every side. Leave with a plan.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#13161b",
+  "theme_color": "#13161b",
+  "icons": [
+    {
+      "src": "/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
