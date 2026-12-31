@@ -1,0 +1,136 @@
+{
+  "id": "personal-career",
+  "version": 1,
+  "name": "Personal Career Council",
+  "purpose": "Individual choices about work, study, relocation, self-employment and direction in life.",
+  "domains": ["decision-science", "behavioral-psychology", "negotiation", "finance"],
+  "keywords": [
+    "career",
+    "job",
+    "quit my job",
+    "resign",
+    "job offer",
+    "salary",
+    "promotion",
+    "relocate",
+    "move to",
+    "graduate school",
+    "degree",
+    "mba",
+    "sabbatical",
+    "freelance",
+    "burnout",
+    "work life balance",
+    "retire",
+    "side project",
+    "my life"
+  ],
+  "seats": [
+    {
+      "role": "Life and work fit",
+      "candidates": ["career-counselor", "drucker-lens", "naval-lens"],
+      "required": true
+    },
+    {
+      "role": "Personal finances and downside",
+      "candidates": ["skeptical-cfo", "buffett-lens", "taleb-lens"],
+      "required": true
+    },
+    {
+      "role": "Path not taken",
+      "candidates": ["opportunity-cost-analyst", "bezos-lens", "naval-lens"],
+      "required": true
+    },
+    {
+      "role": "Dissent",
+      "candidates": ["contrarian", "naval-lens", "graham-lens"],
+      "required": false
+    },
+    {
+      "role": "Your own biases",
+      "candidates": ["behavioral-scientist", "kahneman-lens", "munger-lens"],
+      "required": false
+    },
+    {
+      "role": "Terms and offer",
+      "candidates": ["negotiation-strategist", "sanchez-lens", "hormozi-leila-lens"],
+      "required": false
+    },
+    {
+      "role": "Boldness",
+      "candidates": ["blakely-lens", "hoffman-lens", "vaynerchuk-lens"],
+      "required": false
+    },
+    {
+      "role": "Employer view",
+      "candidates": ["talent-partner", "horowitz-lens", "grove-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 8,
+  "selectionLogic": "The person's own values are seated first. The finance seat provides the doubt at three seats, applied to household savings instead of a company. Add the terms seat when there is an offer to discuss.",
+  "evidenceRequirements": [
+    "Savings, essential costs and dependants",
+    "Conversations with people already on the path",
+    "Written terms of any offer",
+    "What the person wants an ordinary week to look like"
+  ],
+  "riskPriorities": [
+    "Financial strain on the household",
+    "Escaping a problem that will follow",
+    "Deciding while exhausted"
+  ],
+  "criteria": [
+    {
+      "id": "personal-fit",
+      "label": "Personal fit",
+      "description": "Match with the person's own values, energy and preferred daily life.",
+      "direction": "benefit",
+      "weight": 30
+    },
+    {
+      "id": "long-term-optionality",
+      "label": "Long-term optionality",
+      "description": "Skills, relationships and choices the person or group still holds after a few years.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "financial-sustainability",
+      "label": "Financial sustainability",
+      "description": "Whether the option can be funded through its lowest cash point and support itself afterwards.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "reversibility",
+      "label": "Reversibility",
+      "description": "How cheaply and completely the choice can be undone. Easier to undo scores higher.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "expected-value",
+      "label": "Expected value",
+      "description": "Size of the likely gain, weighted by how probable it is, over the period that matters for this decision.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "risk-exposure",
+      "label": "Risk exposure",
+      "description": "Likelihood and severity of credible harm or loss, after planned mitigations.",
+      "direction": "cost",
+      "weight": 15
+    }
+  ],
+  "debateStrategy": "Keep the tone respectful and concrete. Differences in values are presented as questions for the person to answer, and never settled by vote.",
+  "deliverables": [
+    "Recommendation with the values it assumes",
+    "A small trial that can start this month",
+    "Financial cushion needed",
+    "Date to review the choice"
+  ],
+  "custom": false
+}

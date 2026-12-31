@@ -1,0 +1,137 @@
+{
+  "id": "investment-analysis",
+  "version": 1,
+  "name": "Investment Analysis Council",
+  "purpose": "Committing capital to a company, asset, fund or large internal project. For analysis and education only, and not personalized financial advice.",
+  "domains": ["capital-allocation", "finance", "risk-management", "decision-science"],
+  "keywords": [
+    "invest",
+    "investment",
+    "investing",
+    "stock",
+    "shares",
+    "portfolio",
+    "valuation",
+    "return",
+    "roi",
+    "irr",
+    "capital allocation",
+    "real estate",
+    "property",
+    "fund",
+    "bond",
+    "dividend",
+    "angel investment",
+    "asset",
+    "due diligence"
+  ],
+  "seats": [
+    {
+      "role": "Cash and downside",
+      "candidates": ["skeptical-cfo", "graham-lens", "buffett-lens"],
+      "required": true
+    },
+    {
+      "role": "Alternative uses of capital",
+      "candidates": ["opportunity-cost-analyst", "buffett-lens", "munger-lens"],
+      "required": true
+    },
+    {
+      "role": "Dissent on the thesis",
+      "candidates": ["contrarian", "taleb-lens", "munger-lens"],
+      "required": true
+    },
+    {
+      "role": "Evidence behind the thesis",
+      "candidates": ["evidence-auditor", "feynman-lens", "graham-lens"],
+      "required": false
+    },
+    {
+      "role": "Durability of the business",
+      "candidates": ["buffett-lens", "porter-lens", "unit-economist"],
+      "required": false
+    },
+    {
+      "role": "Tail risk",
+      "candidates": ["taleb-lens", "premortem-facilitator", "dalio-lens"],
+      "required": false
+    },
+    {
+      "role": "Cycle and diversification",
+      "candidates": ["dalio-lens", "systems-thinker", "graham-lens"],
+      "required": false
+    },
+    {
+      "role": "Investor behaviour",
+      "candidates": ["behavioral-scientist", "kahneman-lens", "munger-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 8,
+  "selectionLogic": "Downside, alternatives and dissent are seated before anyone makes the case for return. Lens seats then add distinct schools of thought: business quality, tail risk and diversification.",
+  "evidenceRequirements": [
+    "Audited or primary financial records",
+    "Base rates of return for comparable investments",
+    "Liquidity, fees, tax treatment and exit terms",
+    "Source and date of each valuation input"
+  ],
+  "riskPriorities": [
+    "Permanent loss of capital",
+    "Concentration and illiquidity",
+    "A story that replaces a valuation",
+    "Money that will be needed soon"
+  ],
+  "criteria": [
+    {
+      "id": "expected-value",
+      "label": "Expected value",
+      "description": "Size of the likely gain, weighted by how probable it is, over the period that matters for this decision.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "downside-protection",
+      "label": "Downside protection",
+      "description": "How much capital or position is preserved if the thesis turns out to be wrong.",
+      "direction": "benefit",
+      "weight": 25
+    },
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "opportunity-cost",
+      "label": "Opportunity cost",
+      "description": "Value of the best alternative use of the same people, money and attention that is given up.",
+      "direction": "cost",
+      "weight": 15
+    },
+    {
+      "id": "reversibility",
+      "label": "Reversibility",
+      "description": "How cheaply and completely the choice can be undone. Easier to undo scores higher.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "financial-sustainability",
+      "label": "Financial sustainability",
+      "description": "Whether the option can be funded through its lowest cash point and support itself afterwards.",
+      "direction": "benefit",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "Dissent presents the bear case first. Supporters must answer it with evidence, and must state the price or fact at which they would change their minds.",
+  "deliverables": [
+    "Thesis and counter-thesis",
+    "Range of outcomes with assumptions",
+    "Position limit and exit conditions",
+    "Items needing professional advice"
+  ],
+  "custom": false
+}

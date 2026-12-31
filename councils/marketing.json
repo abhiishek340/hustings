@@ -1,0 +1,143 @@
+{
+  "id": "marketing",
+  "version": 1,
+  "name": "Marketing Council",
+  "purpose": "Positioning, campaigns, channels, content and budget for reaching and persuading an audience.",
+  "domains": ["marketing", "brand", "growth", "behavioral-psychology"],
+  "keywords": [
+    "marketing",
+    "campaign",
+    "advertising",
+    "ads",
+    "content",
+    "social media",
+    "seo",
+    "brand awareness",
+    "audience",
+    "messaging",
+    "influencer",
+    "newsletter",
+    "email campaign",
+    "launch campaign",
+    "podcast",
+    "pr",
+    "sponsorship",
+    "tagline",
+    "positioning"
+  ],
+  "seats": [
+    {
+      "role": "Channels and reach",
+      "candidates": ["distribution-strategist", "vaynerchuk-lens", "hormozi-alex-lens"],
+      "required": true
+    },
+    {
+      "role": "Brand meaning",
+      "candidates": ["brand-steward", "blakely-lens", "jobs-lens"],
+      "required": true
+    },
+    {
+      "role": "Doubt about results",
+      "candidates": ["evidence-auditor", "kahneman-lens", "feynman-lens"],
+      "required": true
+    },
+    {
+      "role": "Testing",
+      "candidates": ["growth-experimenter", "ries-lens", "hormozi-alex-lens"],
+      "required": false
+    },
+    {
+      "role": "Audience behaviour",
+      "candidates": ["behavioral-scientist", "kahneman-lens", "vaynerchuk-lens"],
+      "required": false
+    },
+    {
+      "role": "Return on spend",
+      "candidates": ["unit-economist", "sanchez-lens", "skeptical-cfo"],
+      "required": false
+    },
+    {
+      "role": "Attention and content",
+      "candidates": ["vaynerchuk-lens", "blakely-lens", "jobs-lens"],
+      "required": false
+    },
+    {
+      "role": "Dissent",
+      "candidates": ["contrarian", "jobs-lens", "drucker-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 8,
+  "selectionLogic": "Reach, meaning and doubt are seated first to balance short-term response with long-term memory, and to stop activity being reported as results. Testing and economics follow when budget is material.",
+  "evidenceRequirements": [
+    "How recent customers say they found you",
+    "Cost per qualified lead by channel",
+    "Unprompted descriptions of the brand",
+    "Past campaign results, including failures"
+  ],
+  "riskPriorities": [
+    "Spending on reach without a clear message",
+    "Attribution that flatters the channel in use",
+    "Tactics that cheapen the brand"
+  ],
+  "criteria": [
+    {
+      "id": "distribution-fit",
+      "label": "Distribution fit",
+      "description": "Whether there is a repeatable, affordable way to reach the intended buyers.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "expected-value",
+      "label": "Expected value",
+      "description": "Size of the likely gain, weighted by how probable it is, over the period that matters for this decision.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "brand-fit",
+      "label": "Brand fit",
+      "description": "Whether the option strengthens what people already recognize and expect.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "time-to-impact",
+      "label": "Time to impact",
+      "description": "How soon a meaningful, observable result appears. Faster scores higher.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "resource-requirements",
+      "label": "Resource requirements",
+      "description": "Amount of money, people and leadership attention consumed.",
+      "direction": "cost",
+      "weight": 10
+    },
+    {
+      "id": "learning-value",
+      "label": "Learning value",
+      "description": "How much the option reduces the most important uncertainty, whatever the result.",
+      "direction": "benefit",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "Agree on who the audience is and what they should remember before comparing channels. Brand and growth seats then argue over the split between lasting and immediate effect.",
+  "deliverables": [
+    "Audience and message in one sentence each",
+    "Channel choice with budget",
+    "Test plan and measurement limits",
+    "What to stop doing"
+  ],
+  "custom": false
+}

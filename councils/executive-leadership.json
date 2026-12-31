@@ -1,0 +1,148 @@
+{
+  "id": "executive-leadership",
+  "version": 1,
+  "name": "Executive Leadership Council",
+  "purpose": "Company-wide choices on direction, structure, priorities, culture and major change.",
+  "domains": ["organizational-leadership", "strategy", "operations", "capital-allocation"],
+  "keywords": [
+    "leadership",
+    "executive",
+    "ceo",
+    "reorganize",
+    "reorg",
+    "restructure",
+    "restructuring",
+    "layoff",
+    "layoffs",
+    "culture",
+    "priorities",
+    "okrs",
+    "remote work",
+    "return to office",
+    "board",
+    "strategy",
+    "transformation",
+    "merger of teams",
+    "delegate"
+  ],
+  "seats": [
+    {
+      "role": "Structure and second-order effects",
+      "candidates": ["systems-thinker", "drucker-lens", "grove-lens"],
+      "required": true
+    },
+    {
+      "role": "Financial doubt",
+      "candidates": ["skeptical-cfo", "buffett-lens", "munger-lens"],
+      "required": true
+    },
+    {
+      "role": "People",
+      "candidates": ["talent-partner", "hormozi-leila-lens", "horowitz-lens"],
+      "required": true
+    },
+    {
+      "role": "Execution",
+      "candidates": ["execution-operator", "wickman-lens", "grove-lens"],
+      "required": false
+    },
+    {
+      "role": "Dissent",
+      "candidates": ["premortem-facilitator", "dalio-lens", "munger-lens"],
+      "required": false
+    },
+    {
+      "role": "Fairness to those affected",
+      "candidates": ["ethicist", "drucker-lens", "dalio-lens"],
+      "required": false
+    },
+    {
+      "role": "Competitive position",
+      "candidates": ["porter-lens", "opportunity-cost-analyst", "bezos-lens"],
+      "required": false
+    },
+    {
+      "role": "Hard calls",
+      "candidates": ["horowitz-lens", "grove-lens", "hormozi-leila-lens"],
+      "required": false
+    },
+    {
+      "role": "Staff response",
+      "candidates": ["behavioral-scientist", "kahneman-lens", "hormozi-leila-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 9,
+  "selectionLogic": "Structure, money and people come first, since most leadership choices fail through one of them. Execution and dissent follow. The fairness seat is expected whenever jobs, pay or location change.",
+  "evidenceRequirements": [
+    "Current priorities and actual allocation of leadership time",
+    "Staff turnover and candid feedback",
+    "Financial effect over at least four quarters",
+    "Results of earlier reorganizations or changes"
+  ],
+  "riskPriorities": [
+    "Loss of key people",
+    "Announcing change without capacity to complete it",
+    "Solving a structural problem by moving names on a chart"
+  ],
+  "criteria": [
+    {
+      "id": "strategic-alignment",
+      "label": "Strategic alignment",
+      "description": "How directly the option advances the stated goals and strengthens the intended position.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "organizational-readiness",
+      "label": "Organizational readiness",
+      "description": "Whether leaders, incentives and staff capacity are in place to absorb the change.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "expected-value",
+      "label": "Expected value",
+      "description": "Size of the likely gain, weighted by how probable it is, over the period that matters for this decision.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "description": "Likelihood that this team can carry it out with the skills, technology and time it really has.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "risk-exposure",
+      "label": "Risk exposure",
+      "description": "Likelihood and severity of credible harm or loss, after planned mitigations.",
+      "direction": "cost",
+      "weight": 10
+    },
+    {
+      "id": "ethical-acceptability",
+      "label": "Ethical acceptability",
+      "description": "Whether risks, consent and distribution of benefit can be defended to those affected.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "reversibility",
+      "label": "Reversibility",
+      "description": "How cheaply and completely the choice can be undone. Easier to undo scores higher.",
+      "direction": "benefit",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "State the problem without mentioning the proposed structure. The debate then tests whether a smaller change would solve it, and who loses under each option.",
+  "deliverables": [
+    "Decision and rationale in plain language",
+    "Sequence of change with owners",
+    "Communication plan for those affected",
+    "Signals for reversing course"
+  ],
+  "custom": false
+}

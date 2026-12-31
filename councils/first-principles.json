@@ -1,0 +1,130 @@
+{
+  "id": "first-principles",
+  "version": 1,
+  "name": "First Principles Council",
+  "purpose": "Rebuilding a problem from what is known to be true, when convention or habit is driving the options.",
+  "domains": ["systems-thinking", "scientific-reasoning", "strategy", "decision-science"],
+  "keywords": [
+    "first principles",
+    "rethink",
+    "from scratch",
+    "fundamentals",
+    "why do we",
+    "reinvent",
+    "assumptions",
+    "root cause",
+    "reframe",
+    "question everything",
+    "convention",
+    "zero-based",
+    "start over",
+    "physics of"
+  ],
+  "seats": [
+    {
+      "role": "Test of what is known",
+      "candidates": ["scientific-methodologist", "feynman-lens", "munger-lens"],
+      "required": true
+    },
+    {
+      "role": "Structure of the problem",
+      "candidates": ["systems-thinker", "munger-lens", "drucker-lens"],
+      "required": true
+    },
+    {
+      "role": "Dissent on the premise",
+      "candidates": ["contrarian", "musk-lens", "taleb-lens"],
+      "required": true
+    },
+    {
+      "role": "Human need",
+      "candidates": ["product-discovery-lead", "christensen-lens", "norman-lens"],
+      "required": false
+    },
+    {
+      "role": "Limits and cost floor",
+      "candidates": ["musk-lens", "unit-economist", "principal-architect"],
+      "required": false
+    },
+    {
+      "role": "Plain explanation",
+      "candidates": ["feynman-lens", "evidence-auditor", "naval-lens"],
+      "required": false
+    },
+    {
+      "role": "Zero-based comparison",
+      "candidates": ["opportunity-cost-analyst", "buffett-lens", "bezos-lens"],
+      "required": false
+    },
+    {
+      "role": "Path from here",
+      "candidates": ["execution-operator", "wickman-lens", "ries-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 8,
+  "selectionLogic": "Three different methods open the work: testing, structure and premise. Lenses known for reasoning from basics appear from the fifth seat. The final seat keeps the rebuilt answer connected to the present starting point.",
+  "evidenceRequirements": [
+    "Which beliefs are measured facts and which are inherited",
+    "Physical, legal or economic limits with sources",
+    "The original reason for the current practice"
+  ],
+  "riskPriorities": [
+    "Discarding a convention that existed for good reason",
+    "Elegant reasoning from a false premise",
+    "A redesign with no route from today"
+  ],
+  "criteria": [
+    {
+      "id": "causal-clarity",
+      "label": "Causal clarity",
+      "description": "How well the design separates the proposed cause from other explanations.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "expected-value",
+      "label": "Expected value",
+      "description": "Size of the likely gain, weighted by how probable it is, over the period that matters for this decision.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "simplicity",
+      "label": "Simplicity",
+      "description": "How easily buyers, users and staff can understand and explain the option.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "description": "Likelihood that this team can carry it out with the skills, technology and time it really has.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "learning-value",
+      "label": "Learning value",
+      "description": "How much the option reduces the most important uncertainty, whatever the result.",
+      "direction": "benefit",
+      "weight": 15
+    }
+  ],
+  "debateStrategy": "List every assumption and mark it as a law, a constraint someone chose or a habit. Rebuild options using only the first group, then add chosen constraints back one at a time.",
+  "deliverables": [
+    "Assumption table with status",
+    "Restated problem",
+    "At least one option missing from the original list",
+    "First step that tests the new premise"
+  ],
+  "custom": false
+}

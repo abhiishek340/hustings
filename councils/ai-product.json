@@ -1,0 +1,157 @@
+{
+  "id": "ai-product",
+  "version": 1,
+  "name": "AI Product Council",
+  "purpose": "Whether and how to use AI in a product or process, including model choice, evaluation, oversight, cost and acceptable error.",
+  "domains": [
+    "artificial-intelligence",
+    "product-management",
+    "ethics",
+    "security-privacy",
+    "software-architecture"
+  ],
+  "keywords": [
+    "ai",
+    "artificial intelligence",
+    "llm",
+    "machine learning",
+    "ml",
+    "model",
+    "chatbot",
+    "assistant",
+    "agent",
+    "agents",
+    "gpt",
+    "claude",
+    "prompt",
+    "rag",
+    "fine-tune",
+    "fine-tuning",
+    "automation",
+    "copilot",
+    "inference",
+    "embeddings",
+    "hallucination"
+  ],
+  "seats": [
+    {
+      "role": "Model fit and evaluation",
+      "candidates": ["ml-pragmatist", "feynman-lens", "torvalds-lens"],
+      "required": true
+    },
+    {
+      "role": "User problem",
+      "candidates": ["product-discovery-lead", "christensen-lens", "norman-lens"],
+      "required": true
+    },
+    {
+      "role": "Security and data doubt",
+      "candidates": ["security-reviewer", "taleb-lens", "munger-lens"],
+      "required": true
+    },
+    {
+      "role": "Harm and consent",
+      "candidates": ["ethicist", "kahneman-lens", "norman-lens"],
+      "required": false
+    },
+    {
+      "role": "Cost per use",
+      "candidates": ["unit-economist", "hormozi-alex-lens", "skeptical-cfo"],
+      "required": false
+    },
+    {
+      "role": "Dissent",
+      "candidates": ["contrarian", "feynman-lens", "taleb-lens"],
+      "required": false
+    },
+    {
+      "role": "Interaction and recovery",
+      "candidates": ["experience-designer", "norman-lens", "rams-lens"],
+      "required": false
+    },
+    {
+      "role": "Operation in production",
+      "candidates": ["reliability-engineer", "grove-lens", "beck-lens"],
+      "required": false
+    },
+    {
+      "role": "Rules and duties",
+      "candidates": ["regulatory-counsel", "evidence-auditor", "munger-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 9,
+  "selectionLogic": "Evaluation, user need and security form the smallest useful council. The ethics seat is next because errors fall on users. Cost joins early, since inference spend grows with success. Add the rules seat for regulated decisions or personal data.",
+  "evidenceRequirements": [
+    "Performance of a baseline without AI",
+    "Results on real examples with agreed answers",
+    "Cost and latency per request",
+    "What data leaves the organization, and to whom"
+  ],
+  "riskPriorities": [
+    "Confident wrong answers that nobody catches",
+    "Exposure of private data or hidden instructions in content",
+    "Costs that rise faster than revenue",
+    "Unequal error rates across groups"
+  ],
+  "criteria": [
+    {
+      "id": "customer-value",
+      "label": "Customer value",
+      "description": "How much better off the affected customers are, judged in their own terms.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "output-quality",
+      "label": "Output quality",
+      "description": "How well results meet the agreed standard on real cases, including rare and difficult ones.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "description": "Likelihood that this team can carry it out with the skills, technology and time it really has.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "harm-potential",
+      "label": "Harm potential",
+      "description": "Severity and spread of harm to people, weighted toward those who did not choose the risk.",
+      "direction": "cost",
+      "weight": 15
+    },
+    {
+      "id": "security-privacy-risk",
+      "label": "Security and privacy risk",
+      "description": "Exposure of systems and personal data created by the option, after controls.",
+      "direction": "cost",
+      "weight": 10
+    },
+    {
+      "id": "financial-sustainability",
+      "label": "Financial sustainability",
+      "description": "Whether the option can be funded through its lowest cash point and support itself afterwards.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "The first question is what a non-AI version achieves. Advisors then agree the price of a wrong answer, and only afterwards discuss models. Claims about capability need a current source or a test.",
+  "deliverables": [
+    "Use, do not use or test-first verdict",
+    "Evaluation plan with pass mark",
+    "Oversight and fallback design",
+    "Cost ceiling per user"
+  ],
+  "custom": false
+}

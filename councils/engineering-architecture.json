@@ -1,0 +1,146 @@
+{
+  "id": "engineering-architecture",
+  "version": 1,
+  "name": "Engineering Architecture Council",
+  "purpose": "Technical structure, platform, migration, build-or-buy and rewrite decisions that are expensive to reverse.",
+  "domains": ["software-architecture", "engineering-leadership", "security-privacy", "operations"],
+  "keywords": [
+    "architecture",
+    "microservices",
+    "monolith",
+    "database",
+    "migration",
+    "rewrite",
+    "refactor",
+    "infrastructure",
+    "cloud",
+    "api",
+    "framework",
+    "scalability",
+    "tech stack",
+    "technical debt",
+    "kubernetes",
+    "serverless",
+    "postgres",
+    "programming language",
+    "backend",
+    "latency",
+    "build or buy"
+  ],
+  "seats": [
+    {
+      "role": "Structure and boundaries",
+      "candidates": ["principal-architect", "fowler-lens", "torvalds-lens"],
+      "required": true
+    },
+    {
+      "role": "Security doubt",
+      "candidates": ["security-reviewer", "taleb-lens", "torvalds-lens"],
+      "required": true
+    },
+    {
+      "role": "Team and maintenance",
+      "candidates": ["staff-engineering-manager", "beck-lens", "grove-lens"],
+      "required": true
+    },
+    {
+      "role": "Operations and recovery",
+      "candidates": ["reliability-engineer", "torvalds-lens", "beck-lens"],
+      "required": false
+    },
+    {
+      "role": "Dissent and simplicity",
+      "candidates": ["contrarian", "torvalds-lens", "musk-lens"],
+      "required": false
+    },
+    {
+      "role": "Incremental change",
+      "candidates": ["fowler-lens", "beck-lens", "execution-operator"],
+      "required": false
+    },
+    {
+      "role": "Cost and commitment",
+      "candidates": ["skeptical-cfo", "opportunity-cost-analyst", "munger-lens"],
+      "required": false
+    },
+    {
+      "role": "User need",
+      "candidates": ["product-discovery-lead", "bezos-lens", "norman-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 8,
+  "selectionLogic": "Structure, security and team capacity come first, so that a design is judged by whether these people can run it safely. Reliability follows for anything in production. Dissent argues for the boring option or for no change.",
+  "evidenceRequirements": [
+    "Measured load, latency or failure data for the stated problem",
+    "Reversal cost in engineer-weeks",
+    "Team experience with the proposed technology",
+    "Security and data-flow implications"
+  ],
+  "riskPriorities": [
+    "Irreversible coupling or lock-in",
+    "A migration that stalls halfway",
+    "Loss or exposure of data",
+    "A system only one person understands"
+  ],
+  "criteria": [
+    {
+      "id": "maintainability",
+      "label": "Maintainability",
+      "description": "Ease of understanding, changing and operating the system over its expected life.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "description": "Likelihood that this team can carry it out with the skills, technology and time it really has.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "reliability",
+      "label": "Reliability",
+      "description": "Ability to meet user needs under load, failure and change, and to recover quickly.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "security-privacy-risk",
+      "label": "Security and privacy risk",
+      "description": "Exposure of systems and personal data created by the option, after controls.",
+      "direction": "cost",
+      "weight": 15
+    },
+    {
+      "id": "reversibility",
+      "label": "Reversibility",
+      "description": "How cheaply and completely the choice can be undone. Easier to undo scores higher.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "resource-requirements",
+      "label": "Resource requirements",
+      "description": "Amount of money, people and leadership attention consumed.",
+      "direction": "cost",
+      "weight": 10
+    },
+    {
+      "id": "strategic-alignment",
+      "label": "Strategic alignment",
+      "description": "How directly the option advances the stated goals and strengthens the intended position.",
+      "direction": "benefit",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "Ask first for the measured problem. Compare each design with the simplest version that could work. Seats that disagree on scale must state the load at which their view changes.",
+  "deliverables": [
+    "Architecture decision record with consequences",
+    "First slice that reaches production",
+    "Rollback and exit plan",
+    "Open risks with owners"
+  ],
+  "custom": false
+}

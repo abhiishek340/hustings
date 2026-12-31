@@ -1,0 +1,143 @@
+{
+  "id": "pricing",
+  "version": 1,
+  "name": "Pricing Council",
+  "purpose": "Setting or changing price, packaging, charging metric, discounts and free offers.",
+  "domains": ["pricing", "finance", "customer-experience", "behavioral-psychology", "sales"],
+  "keywords": [
+    "pricing",
+    "price",
+    "price increase",
+    "raise prices",
+    "discount",
+    "freemium",
+    "free tier",
+    "free plan",
+    "tier",
+    "tiers",
+    "packaging",
+    "usage-based",
+    "per seat",
+    "willingness to pay",
+    "monetize",
+    "monetization",
+    "annual plan",
+    "paywall",
+    "grandfather"
+  ],
+  "seats": [
+    {
+      "role": "Value and packaging",
+      "candidates": ["pricing-strategist", "hormozi-alex-lens", "porter-lens"],
+      "required": true
+    },
+    {
+      "role": "Margin and churn arithmetic",
+      "candidates": ["unit-economist", "buffett-lens", "skeptical-cfo"],
+      "required": true
+    },
+    {
+      "role": "Doubt about willingness to pay",
+      "candidates": ["evidence-auditor", "kahneman-lens", "munger-lens"],
+      "required": true
+    },
+    {
+      "role": "Existing customers",
+      "candidates": ["customer-advocate", "bezos-lens", "christensen-lens"],
+      "required": false
+    },
+    {
+      "role": "Buyer psychology",
+      "candidates": ["behavioral-scientist", "kahneman-lens", "munger-lens"],
+      "required": false
+    },
+    {
+      "role": "Sales reality",
+      "candidates": ["enterprise-seller", "hormozi-alex-lens", "sanchez-lens"],
+      "required": false
+    },
+    {
+      "role": "Dissent",
+      "candidates": ["contrarian", "taleb-lens", "jobs-lens"],
+      "required": false
+    },
+    {
+      "role": "Test design",
+      "candidates": ["growth-experimenter", "ries-lens", "scientific-methodologist"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 8,
+  "selectionLogic": "Value, arithmetic and doubt come first, so that no number is chosen without a break-even figure and a check on the evidence. The customer seat is next, because most pricing damage falls on existing accounts.",
+  "evidenceRequirements": [
+    "Current margin, churn and distribution of customers by plan",
+    "Win and loss notes with quoted prices",
+    "Observed payment behaviour, preferred to surveys",
+    "Commitments made to existing customers"
+  ],
+  "riskPriorities": [
+    "Losing more volume than break-even allows",
+    "A sense of betrayal among loyal customers",
+    "A charging metric that discourages use"
+  ],
+  "criteria": [
+    {
+      "id": "revenue-impact",
+      "label": "Revenue impact",
+      "description": "Expected change in revenue or gross profit, net of customers lost.",
+      "direction": "benefit",
+      "weight": 25
+    },
+    {
+      "id": "customer-value",
+      "label": "Customer value",
+      "description": "How much better off the affected customers are, judged in their own terms.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "customer-fairness",
+      "label": "Fairness to customers",
+      "description": "Whether affected customers would see the change as reasonable, given what they were promised.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "simplicity",
+      "label": "Simplicity",
+      "description": "How easily buyers, users and staff can understand and explain the option.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "reversibility",
+      "label": "Reversibility",
+      "description": "How cheaply and completely the choice can be undone. Easier to undo scores higher.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "risk-exposure",
+      "label": "Risk exposure",
+      "description": "Likelihood and severity of credible harm or loss, after planned mitigations.",
+      "direction": "cost",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "Compute the break-even loss of customers before arguing. Pricing and customer seats debate the treatment of existing accounts separately from the price for new ones.",
+  "deliverables": [
+    "Recommended price and packaging",
+    "Break-even volume table",
+    "Plan for existing customers",
+    "Test with a rollback trigger"
+  ],
+  "custom": false
+}

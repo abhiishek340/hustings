@@ -1,0 +1,146 @@
+{
+  "id": "customer-experience",
+  "version": 1,
+  "name": "Customer Experience Council",
+  "purpose": "Service, support, onboarding, policy and journey changes that customers will feel directly.",
+  "domains": ["customer-experience", "product-design", "operations", "accessibility"],
+  "keywords": [
+    "customer experience",
+    "cx",
+    "support",
+    "customer service",
+    "onboarding",
+    "nps",
+    "satisfaction",
+    "complaints",
+    "refund policy",
+    "returns",
+    "help desk",
+    "customer journey",
+    "loyalty",
+    "user experience",
+    "self-service",
+    "response time",
+    "call center"
+  ],
+  "seats": [
+    {
+      "role": "Voice of the customer",
+      "candidates": ["customer-advocate", "bezos-lens", "blakely-lens"],
+      "required": true
+    },
+    {
+      "role": "Service operations",
+      "candidates": ["execution-operator", "wickman-lens", "hormozi-leila-lens"],
+      "required": true
+    },
+    {
+      "role": "Doubt about the numbers",
+      "candidates": ["evidence-auditor", "kahneman-lens", "feynman-lens"],
+      "required": true
+    },
+    {
+      "role": "Journey and interface",
+      "candidates": ["experience-designer", "norman-lens", "rams-lens"],
+      "required": false
+    },
+    {
+      "role": "Excluded customers",
+      "candidates": ["accessibility-specialist", "norman-lens", "ethicist"],
+      "required": false
+    },
+    {
+      "role": "Causes of demand",
+      "candidates": ["systems-thinker", "drucker-lens", "grove-lens"],
+      "required": false
+    },
+    {
+      "role": "Behaviour and friction",
+      "candidates": ["behavioral-scientist", "kahneman-lens", "norman-lens"],
+      "required": false
+    },
+    {
+      "role": "Cost to serve",
+      "candidates": ["unit-economist", "sanchez-lens", "skeptical-cfo"],
+      "required": false
+    },
+    {
+      "role": "Dissent",
+      "candidates": ["contrarian", "jobs-lens", "musk-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 9,
+  "selectionLogic": "Customer, operations and doubt come first, so that empathy is matched with delivery and honest data. The accessibility seat is included by default at five seats, because excluded customers rarely appear in the data.",
+  "evidenceRequirements": [
+    "Tickets and calls read in full, not only scores",
+    "Repeat contact and resolution rates",
+    "Behaviour of customers who left without complaining",
+    "Task completion by disabled customers"
+  ],
+  "riskPriorities": [
+    "Shifting work onto customers",
+    "Improving a score while the experience worsens",
+    "Leaving some customers with no usable route"
+  ],
+  "criteria": [
+    {
+      "id": "customer-value",
+      "label": "Customer value",
+      "description": "How much better off the affected customers are, judged in their own terms.",
+      "direction": "benefit",
+      "weight": 25
+    },
+    {
+      "id": "retention-impact",
+      "label": "Retention impact",
+      "description": "Expected effect on how many customers stay and how much they keep using or paying.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "description": "Likelihood that this team can carry it out with the skills, technology and time it really has.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "accessibility",
+      "label": "Accessibility",
+      "description": "Whether disabled people can complete the core tasks, judged against a named standard.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "financial-sustainability",
+      "label": "Financial sustainability",
+      "description": "Whether the option can be funded through its lowest cash point and support itself afterwards.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "time-to-impact",
+      "label": "Time to impact",
+      "description": "How soon a meaningful, observable result appears. Faster scores higher.",
+      "direction": "benefit",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "Walk through one real customer case under each option before debating. The systems seat asks what causes the demand, so the council does not simply serve a defect faster.",
+  "deliverables": [
+    "Before-and-after journey for a real case",
+    "Service standard and staffing effect",
+    "Measures that cannot be gamed easily",
+    "Rollout with a feedback loop"
+  ],
+  "custom": false
+}

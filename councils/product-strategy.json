@@ -1,0 +1,139 @@
+{
+  "id": "product-strategy",
+  "version": 1,
+  "name": "Product Strategy Council",
+  "purpose": "What to build, for whom, in what order, and what to stop, for a product with users or a clear target market.",
+  "domains": ["product-management", "strategy", "customer-experience", "product-design"],
+  "keywords": [
+    "product",
+    "roadmap",
+    "feature",
+    "prioritize",
+    "prioritise",
+    "prioritization",
+    "backlog",
+    "build",
+    "sunset",
+    "deprecate",
+    "product line",
+    "platform",
+    "target user",
+    "positioning",
+    "product market fit",
+    "release"
+  ],
+  "seats": [
+    {
+      "role": "Problem and outcome",
+      "candidates": ["product-discovery-lead", "christensen-lens", "ries-lens"],
+      "required": true
+    },
+    {
+      "role": "Existing customers",
+      "candidates": ["customer-advocate", "bezos-lens", "norman-lens"],
+      "required": true
+    },
+    {
+      "role": "Dissent",
+      "candidates": ["contrarian", "jobs-lens", "musk-lens"],
+      "required": true
+    },
+    {
+      "role": "Trade-offs",
+      "candidates": ["opportunity-cost-analyst", "drucker-lens", "jobs-lens"],
+      "required": false
+    },
+    {
+      "role": "Technical shape",
+      "candidates": ["principal-architect", "fowler-lens", "beck-lens"],
+      "required": false
+    },
+    {
+      "role": "Market position",
+      "candidates": ["porter-lens", "distribution-strategist", "christensen-lens"],
+      "required": false
+    },
+    {
+      "role": "Interface and flow",
+      "candidates": ["experience-designer", "rams-lens", "norman-lens"],
+      "required": false
+    },
+    {
+      "role": "Delivery",
+      "candidates": ["execution-operator", "grove-lens", "wickman-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 8,
+  "selectionLogic": "Problem, customer and dissent form the core, since product debates often assume the feature is wanted. The trade-off seat makes the council name what will be dropped. Technical and design seats join when options differ in how they are built or used.",
+  "evidenceRequirements": [
+    "Observed user behaviour tied to the problem",
+    "Usage of current features by segment",
+    "Effort ranges from the people who would do the work"
+  ],
+  "riskPriorities": [
+    "Building what is asked for and missing what is needed",
+    "Spreading the team across too many bets",
+    "Harming existing users for the sake of new ones"
+  ],
+  "criteria": [
+    {
+      "id": "customer-value",
+      "label": "Customer value",
+      "description": "How much better off the affected customers are, judged in their own terms.",
+      "direction": "benefit",
+      "weight": 25
+    },
+    {
+      "id": "strategic-alignment",
+      "label": "Strategic alignment",
+      "description": "How directly the option advances the stated goals and strengthens the intended position.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "expected-value",
+      "label": "Expected value",
+      "description": "Size of the likely gain, weighted by how probable it is, over the period that matters for this decision.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "description": "Likelihood that this team can carry it out with the skills, technology and time it really has.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "opportunity-cost",
+      "label": "Opportunity cost",
+      "description": "Value of the best alternative use of the same people, money and attention that is given up.",
+      "direction": "cost",
+      "weight": 10
+    },
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "reversibility",
+      "label": "Reversibility",
+      "description": "How cheaply and completely the choice can be undone. Easier to undo scores higher.",
+      "direction": "benefit",
+      "weight": 5
+    }
+  ],
+  "debateStrategy": "Each advisor names the user outcome the option changes before arguing for it. The debate centers on what is given up. Dissent argues for building nothing or removing something.",
+  "deliverables": [
+    "Chosen direction and target user",
+    "What will not be built, and why",
+    "Outcome metric with baseline and target",
+    "First release scope"
+  ],
+  "custom": false
+}

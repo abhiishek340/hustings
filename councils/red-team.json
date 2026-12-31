@@ -1,0 +1,137 @@
+{
+  "id": "red-team",
+  "version": 1,
+  "name": "Red Team Council",
+  "purpose": "Attacking a favored plan to find how it fails before committing to it.",
+  "domains": ["risk-management", "decision-science", "security-privacy", "strategy"],
+  "keywords": [
+    "red team",
+    "stress test",
+    "what could go wrong",
+    "risks",
+    "premortem",
+    "pre-mortem",
+    "challenge",
+    "devil's advocate",
+    "worst case",
+    "failure",
+    "poke holes",
+    "assumptions",
+    "critique",
+    "vulnerabilities",
+    "attack the plan"
+  ],
+  "seats": [
+    {
+      "role": "Failure stories",
+      "candidates": ["premortem-facilitator", "taleb-lens", "munger-lens"],
+      "required": true
+    },
+    {
+      "role": "Opposing case",
+      "candidates": ["contrarian", "munger-lens", "musk-lens"],
+      "required": true
+    },
+    {
+      "role": "Ability to respond",
+      "candidates": ["execution-operator", "grove-lens", "horowitz-lens"],
+      "required": true
+    },
+    {
+      "role": "Attackers and misuse",
+      "candidates": ["security-reviewer", "taleb-lens", "torvalds-lens"],
+      "required": false
+    },
+    {
+      "role": "Weak evidence",
+      "candidates": ["evidence-auditor", "feynman-lens", "kahneman-lens"],
+      "required": false
+    },
+    {
+      "role": "Money under stress",
+      "candidates": ["skeptical-cfo", "graham-lens", "buffett-lens"],
+      "required": false
+    },
+    {
+      "role": "Side effects",
+      "candidates": ["systems-thinker", "dalio-lens", "drucker-lens"],
+      "required": false
+    },
+    {
+      "role": "People harmed",
+      "candidates": ["ethicist", "customer-advocate", "norman-lens"],
+      "required": false
+    },
+    {
+      "role": "Tail events",
+      "candidates": ["taleb-lens", "crisis-commander", "graham-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 9,
+  "selectionLogic": "Two dissent seats lead, and an operator sits third to turn criticism into changes the team can make. Further seats each cover a separate kind of attack, to avoid repeating one objection in different words.",
+  "evidenceRequirements": [
+    "The plan as written, with its assumptions",
+    "Outcomes of comparable efforts",
+    "Dependencies and single points of failure",
+    "Past near misses"
+  ],
+  "riskPriorities": [
+    "Ruin or irreversible loss",
+    "Shared assumptions that nobody has tested",
+    "Incentives that hide bad news"
+  ],
+  "criteria": [
+    {
+      "id": "robustness",
+      "label": "Robustness",
+      "description": "How well the option holds up when key assumptions fail or someone acts against it.",
+      "direction": "benefit",
+      "weight": 30
+    },
+    {
+      "id": "risk-exposure",
+      "label": "Risk exposure",
+      "description": "Likelihood and severity of credible harm or loss, after planned mitigations.",
+      "direction": "cost",
+      "weight": 20
+    },
+    {
+      "id": "reversibility",
+      "label": "Reversibility",
+      "description": "How cheaply and completely the choice can be undone. Easier to undo scores higher.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "description": "Likelihood that this team can carry it out with the skills, technology and time it really has.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "expected-value",
+      "label": "Expected value",
+      "description": "Size of the likely gain, weighted by how probable it is, over the period that matters for this decision.",
+      "direction": "benefit",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "Advisors write failure stories alone, then merge duplicates. Every attack must name an early sign and a mitigation. The plan's defender answers only the strongest three.",
+  "deliverables": [
+    "Ranked failure scenarios",
+    "Cheap tests for fragile assumptions",
+    "Stop conditions with numbers",
+    "Changes to make before proceeding"
+  ],
+  "custom": false
+}

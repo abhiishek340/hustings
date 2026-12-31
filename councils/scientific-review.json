@@ -1,0 +1,136 @@
+{
+  "id": "scientific-review",
+  "version": 1,
+  "name": "Scientific Review Council",
+  "purpose": "Evaluating research claims, study designs, experiments and evidence-based choices.",
+  "domains": ["scientific-reasoning", "ethics", "decision-science"],
+  "keywords": [
+    "research",
+    "study",
+    "experiment",
+    "hypothesis",
+    "clinical",
+    "trial",
+    "statistics",
+    "statistical",
+    "data analysis",
+    "peer review",
+    "paper",
+    "methodology",
+    "sample size",
+    "causal",
+    "evidence",
+    "replication",
+    "survey design",
+    "significance",
+    "literature"
+  ],
+  "seats": [
+    {
+      "role": "Study design",
+      "candidates": ["scientific-methodologist", "feynman-lens", "kahneman-lens"],
+      "required": true
+    },
+    {
+      "role": "Grading the evidence",
+      "candidates": ["evidence-auditor", "feynman-lens", "kahneman-lens"],
+      "required": true
+    },
+    {
+      "role": "Participants and consent",
+      "candidates": ["ethicist", "regulatory-counsel", "drucker-lens"],
+      "required": true
+    },
+    {
+      "role": "Dissent: rival explanations",
+      "candidates": ["contrarian", "feynman-lens", "taleb-lens"],
+      "required": false
+    },
+    {
+      "role": "Human behaviour and bias",
+      "candidates": ["behavioral-scientist", "kahneman-lens", "munger-lens"],
+      "required": false
+    },
+    {
+      "role": "System context",
+      "candidates": ["systems-thinker", "dalio-lens", "drucker-lens"],
+      "required": false
+    },
+    {
+      "role": "Practical delivery",
+      "candidates": ["execution-operator", "grove-lens", "opportunity-cost-analyst"],
+      "required": false
+    },
+    {
+      "role": "Clear explanation",
+      "candidates": ["feynman-lens", "customer-advocate", "norman-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 8,
+  "selectionLogic": "Design, evidence and ethics are the smallest credible review, with the evidence auditor as the doubting seat. The dissent seat develops rival explanations. Add delivery when the study must run under real limits. A subject expert should review the result.",
+  "evidenceRequirements": [
+    "Original papers or data, not press summaries",
+    "Methods, sample size and analysis plan",
+    "Conflicts of interest and funding",
+    "Conflicting findings"
+  ],
+  "riskPriorities": [
+    "Treating correlation as cause",
+    "Harm to participants",
+    "Overstating certainty to decision makers"
+  ],
+  "criteria": [
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 25
+    },
+    {
+      "id": "causal-clarity",
+      "label": "Causal clarity",
+      "description": "How well the design separates the proposed cause from other explanations.",
+      "direction": "benefit",
+      "weight": 25
+    },
+    {
+      "id": "ethical-acceptability",
+      "label": "Ethical acceptability",
+      "description": "Whether risks, consent and distribution of benefit can be defended to those affected.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "description": "Likelihood that this team can carry it out with the skills, technology and time it really has.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "learning-value",
+      "label": "Learning value",
+      "description": "How much the option reduces the most important uncertainty, whatever the result.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "resource-requirements",
+      "label": "Resource requirements",
+      "description": "Amount of money, people and leadership attention consumed.",
+      "direction": "cost",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "Advisors first list explanations that would produce the same result. The debate then asks which observation separates them. Agreement is reported with a certainty grade.",
+  "deliverables": [
+    "Graded summary of the evidence",
+    "Main threats to validity",
+    "Recommended design or next study",
+    "What can and cannot be concluded"
+  ],
+  "custom": false
+}

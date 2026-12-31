@@ -1,0 +1,147 @@
+{
+  "id": "saas-growth",
+  "version": 1,
+  "name": "SaaS Growth Council",
+  "purpose": "Growth choices for subscription software: acquisition, activation, retention, expansion and the move between self-serve and sales-led.",
+  "domains": ["growth", "marketing", "sales", "pricing", "customer-experience"],
+  "keywords": [
+    "saas",
+    "growth",
+    "churn",
+    "retention",
+    "activation",
+    "onboarding",
+    "mrr",
+    "arr",
+    "cac",
+    "ltv",
+    "self-serve",
+    "product-led",
+    "plg",
+    "trial",
+    "conversion",
+    "expansion revenue",
+    "upsell",
+    "funnel",
+    "subscription"
+  ],
+  "seats": [
+    {
+      "role": "Growth testing",
+      "candidates": ["growth-experimenter", "vaynerchuk-lens", "ries-lens"],
+      "required": true
+    },
+    {
+      "role": "Unit economics",
+      "candidates": ["unit-economist", "hormozi-alex-lens", "buffett-lens"],
+      "required": true
+    },
+    {
+      "role": "Doubt about the data",
+      "candidates": ["evidence-auditor", "kahneman-lens", "feynman-lens"],
+      "required": true
+    },
+    {
+      "role": "Retention and customer view",
+      "candidates": ["customer-advocate", "christensen-lens", "bezos-lens"],
+      "required": false
+    },
+    {
+      "role": "Dissent",
+      "candidates": ["contrarian", "taleb-lens", "musk-lens"],
+      "required": false
+    },
+    {
+      "role": "Channel strategy",
+      "candidates": ["distribution-strategist", "hoffman-lens", "martell-lens"],
+      "required": false
+    },
+    {
+      "role": "Packaging and price",
+      "candidates": ["pricing-strategist", "hormozi-alex-lens", "porter-lens"],
+      "required": false
+    },
+    {
+      "role": "Larger accounts",
+      "candidates": ["enterprise-seller", "hormozi-alex-lens", "horowitz-lens"],
+      "required": false
+    },
+    {
+      "role": "Loops and limits",
+      "candidates": ["systems-thinker", "grove-lens", "drucker-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 9,
+  "selectionLogic": "Testing, unit economics and doubt about the data are seated first, so that growth is judged by customers who stay and pay. The customer seat is fourth and dissent fifth. Add channel, packaging or enterprise seats according to where the constraint lies.",
+  "evidenceRequirements": [
+    "Cohort retention with raw counts",
+    "Acquisition cost by channel, with paid channels separated",
+    "Funnel conversion by step and source"
+  ],
+  "riskPriorities": [
+    "Scaling acquisition on top of weak retention",
+    "Reading tracking noise as progress",
+    "Dependence on one channel"
+  ],
+  "criteria": [
+    {
+      "id": "retention-impact",
+      "label": "Retention impact",
+      "description": "Expected effect on how many customers stay and how much they keep using or paying.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "expected-value",
+      "label": "Expected value",
+      "description": "Size of the likely gain, weighted by how probable it is, over the period that matters for this decision.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "financial-sustainability",
+      "label": "Financial sustainability",
+      "description": "Whether the option can be funded through its lowest cash point and support itself afterwards.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "customer-value",
+      "label": "Customer value",
+      "description": "How much better off the affected customers are, judged in their own terms.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "distribution-fit",
+      "label": "Distribution fit",
+      "description": "Whether there is a repeatable, affordable way to reach the intended buyers.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "time-to-impact",
+      "label": "Time to impact",
+      "description": "How soon a meaningful, observable result appears. Faster scores higher.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "Settle first whether the constraint is acquisition, activation or retention, using cohort data. Growth proposals must then name a guardrail metric that economics and customer seats accept.",
+  "deliverables": [
+    "The constraint, with its evidence",
+    "Ranked experiments with thresholds",
+    "Unit economics before and after",
+    "Guardrail metrics"
+  ],
+  "custom": false
+}

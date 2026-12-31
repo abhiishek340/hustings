@@ -1,0 +1,147 @@
+{
+  "id": "acquisition",
+  "version": 1,
+  "name": "Acquisition Council",
+  "purpose": "Buying or selling a business, product line or team, including price, structure and integration.",
+  "domains": ["acquisitions", "finance", "negotiation", "risk-management"],
+  "keywords": [
+    "acquisition",
+    "acquire",
+    "buy a business",
+    "merger",
+    "m&a",
+    "sell the company",
+    "exit",
+    "buyout",
+    "takeover",
+    "due diligence",
+    "earn-out",
+    "letter of intent",
+    "acquihire",
+    "seller financing",
+    "small business purchase",
+    "integration",
+    "offer to buy"
+  ],
+  "seats": [
+    {
+      "role": "Diligence",
+      "candidates": ["acquisition-diligence-lead", "graham-lens", "sanchez-lens"],
+      "required": true
+    },
+    {
+      "role": "Financing and downside",
+      "candidates": ["skeptical-cfo", "buffett-lens", "graham-lens"],
+      "required": true
+    },
+    {
+      "role": "Strategic reason and alternatives",
+      "candidates": ["opportunity-cost-analyst", "porter-lens", "christensen-lens"],
+      "required": true
+    },
+    {
+      "role": "Deal terms",
+      "candidates": ["negotiation-strategist", "sanchez-lens", "munger-lens"],
+      "required": false
+    },
+    {
+      "role": "People after closing",
+      "candidates": ["talent-partner", "horowitz-lens", "hormozi-leila-lens"],
+      "required": false
+    },
+    {
+      "role": "Dissent",
+      "candidates": ["premortem-facilitator", "munger-lens", "taleb-lens"],
+      "required": false
+    },
+    {
+      "role": "Integration",
+      "candidates": ["execution-operator", "wickman-lens", "grove-lens"],
+      "required": false
+    },
+    {
+      "role": "Owner-operator view",
+      "candidates": ["sanchez-lens", "buffett-lens", "hormozi-alex-lens"],
+      "required": false
+    },
+    {
+      "role": "Rules and approvals",
+      "candidates": ["regulatory-counsel", "security-reviewer", "munger-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 9,
+  "selectionLogic": "Two doubting seats, on the asset and on the financing, come before terms are discussed. The strategy seat must name what else the money could do. People and integration seats join from five upward, since value is usually lost there.",
+  "evidenceRequirements": [
+    "Bank statements, tax filings and customer-level revenue",
+    "Key contracts and change-of-control terms",
+    "Financing terms under a downside case",
+    "A named integration owner"
+  ],
+  "riskPriorities": [
+    "Overpaying for expected synergies",
+    "Loss of key customers or people",
+    "Debt that endangers the existing business",
+    "Undisclosed liabilities"
+  ],
+  "criteria": [
+    {
+      "id": "expected-value",
+      "label": "Expected value",
+      "description": "Size of the likely gain, weighted by how probable it is, over the period that matters for this decision.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "strategic-alignment",
+      "label": "Strategic alignment",
+      "description": "How directly the option advances the stated goals and strengthens the intended position.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "downside-protection",
+      "label": "Downside protection",
+      "description": "How much capital or position is preserved if the thesis turns out to be wrong.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "integration-risk",
+      "label": "Integration risk",
+      "description": "Likelihood that key people, customers or systems are lost or stall after the transaction.",
+      "direction": "cost",
+      "weight": 15
+    },
+    {
+      "id": "financial-sustainability",
+      "label": "Financial sustainability",
+      "description": "Whether the option can be funded through its lowest cash point and support itself afterwards.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "opportunity-cost",
+      "label": "Opportunity cost",
+      "description": "Value of the best alternative use of the same people, money and attention that is given up.",
+      "direction": "cost",
+      "weight": 5
+    }
+  ],
+  "debateStrategy": "Set the walk-away price before advocates speak. Diligence and terms seats then sort each unknown into investigate, price in or walk away.",
+  "deliverables": [
+    "Buy, restructure the offer or walk-away verdict",
+    "Maximum price and structure",
+    "Diligence list with deal breakers",
+    "First 100 days"
+  ],
+  "custom": false
+}

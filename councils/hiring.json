@@ -1,0 +1,142 @@
+{
+  "id": "hiring",
+  "version": 1,
+  "name": "Hiring Council",
+  "purpose": "Opening, shaping and filling roles, including promote, contract or hire, and choosing between types of candidate.",
+  "domains": ["hiring", "organizational-leadership", "finance"],
+  "keywords": [
+    "hire",
+    "hiring",
+    "recruit",
+    "recruiting",
+    "candidate",
+    "job offer",
+    "job description",
+    "contractor",
+    "freelancer",
+    "promote",
+    "promotion",
+    "headcount",
+    "interview",
+    "first employee",
+    "co-founder",
+    "salary",
+    "compensation",
+    "agency or employee"
+  ],
+  "seats": [
+    {
+      "role": "Role and selection",
+      "candidates": ["talent-partner", "hormozi-leila-lens", "horowitz-lens"],
+      "required": true
+    },
+    {
+      "role": "Cost and timing doubt",
+      "candidates": ["skeptical-cfo", "graham-lens", "munger-lens"],
+      "required": true
+    },
+    {
+      "role": "Work to be done",
+      "candidates": ["execution-operator", "wickman-lens", "martell-lens"],
+      "required": true
+    },
+    {
+      "role": "Bias in judgment",
+      "candidates": ["behavioral-scientist", "kahneman-lens", "dalio-lens"],
+      "required": false
+    },
+    {
+      "role": "Manager and team load",
+      "candidates": ["staff-engineering-manager", "grove-lens", "horowitz-lens"],
+      "required": false
+    },
+    {
+      "role": "Dissent: do not hire",
+      "candidates": ["contrarian", "munger-lens", "martell-lens"],
+      "required": false
+    },
+    {
+      "role": "Alternatives to a hire",
+      "candidates": ["opportunity-cost-analyst", "martell-lens", "naval-lens"],
+      "required": false
+    },
+    {
+      "role": "Terms and offer",
+      "candidates": ["negotiation-strategist", "hormozi-leila-lens", "sanchez-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 8,
+  "selectionLogic": "The council checks first that a hire is the right answer: outcome, affordability and the actual work. The bias seat protects selection. Add the terms seat when an offer is close.",
+  "evidenceRequirements": [
+    "Outcomes expected in the first year",
+    "Full cost of the role, including management time",
+    "Scored evidence from interviews or work samples",
+    "Reasons earlier people left the role"
+  ],
+  "riskPriorities": [
+    "A permanent cost for a temporary need",
+    "Choosing on chemistry",
+    "Overloading the manager or the team"
+  ],
+  "criteria": [
+    {
+      "id": "role-fit",
+      "label": "Role and outcome fit",
+      "description": "Match between what the option provides and the results the role must produce in the first year.",
+      "direction": "benefit",
+      "weight": 25
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "description": "Likelihood that this team can carry it out with the skills, technology and time it really has.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "financial-sustainability",
+      "label": "Financial sustainability",
+      "description": "Whether the option can be funded through its lowest cash point and support itself afterwards.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "time-to-impact",
+      "label": "Time to impact",
+      "description": "How soon a meaningful, observable result appears. Faster scores higher.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "selection-fairness",
+      "label": "Fairness of process",
+      "description": "Whether candidates and current staff are treated consistently, on evidence relevant to the job.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "opportunity-cost",
+      "label": "Opportunity cost",
+      "description": "Value of the best alternative use of the same people, money and attention that is given up.",
+      "direction": "cost",
+      "weight": 10
+    },
+    {
+      "id": "reversibility",
+      "label": "Reversibility",
+      "description": "How cheaply and completely the choice can be undone. Easier to undo scores higher.",
+      "direction": "benefit",
+      "weight": 15
+    }
+  ],
+  "debateStrategy": "First debate whether the work should exist, then who should do it. Views on candidates are written before discussion, and must refer to the scorecard.",
+  "deliverables": [
+    "Hire, contract, develop or remove-the-work verdict",
+    "Outcome scorecard",
+    "Selection steps with scoring",
+    "90-day plan and check-in dates"
+  ],
+  "custom": false
+}

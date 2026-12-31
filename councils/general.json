@@ -1,0 +1,149 @@
+{
+  "id": "general",
+  "version": 1,
+  "name": "Custom Council",
+  "purpose": "A broad, balanced starting point for any decision. Change the seats, criteria and weights to suit the question.",
+  "domains": [
+    "decision-science",
+    "strategy",
+    "risk-management",
+    "finance",
+    "customer-experience",
+    "operations"
+  ],
+  "keywords": [
+    "decision",
+    "decide",
+    "choose",
+    "choice",
+    "should i",
+    "should we",
+    "option",
+    "compare",
+    "versus",
+    "trade-off",
+    "tradeoff",
+    "dilemma",
+    "advice",
+    "pros and cons"
+  ],
+  "seats": [
+    {
+      "role": "Alternatives and trade-offs",
+      "candidates": ["opportunity-cost-analyst", "drucker-lens", "bezos-lens"],
+      "required": true
+    },
+    {
+      "role": "Cost and downside doubt",
+      "candidates": ["skeptical-cfo", "munger-lens", "buffett-lens"],
+      "required": true
+    },
+    {
+      "role": "People affected",
+      "candidates": ["customer-advocate", "ethicist", "bezos-lens"],
+      "required": true
+    },
+    {
+      "role": "Dissent",
+      "candidates": ["contrarian", "taleb-lens", "munger-lens"],
+      "required": false
+    },
+    {
+      "role": "Execution",
+      "candidates": ["execution-operator", "wickman-lens", "grove-lens"],
+      "required": false
+    },
+    {
+      "role": "Evidence",
+      "candidates": ["evidence-auditor", "feynman-lens", "kahneman-lens"],
+      "required": false
+    },
+    {
+      "role": "Second-order effects",
+      "candidates": ["systems-thinker", "dalio-lens", "drucker-lens"],
+      "required": false
+    },
+    {
+      "role": "Human behaviour",
+      "candidates": ["behavioral-scientist", "kahneman-lens", "munger-lens"],
+      "required": false
+    },
+    {
+      "role": "Failure planning",
+      "candidates": ["premortem-facilitator", "taleb-lens", "dalio-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 9,
+  "selectionLogic": "The order moves from trade-offs, cost and people to dissent and delivery, so any size stays balanced. Replace later seats with specialists where the decision calls for them, and keep at least one skeptic or dissent seat.",
+  "evidenceRequirements": [
+    "The facts the decision depends on, with sources",
+    "Hard limits on money, time and conduct",
+    "What has been tried before"
+  ],
+  "riskPriorities": [
+    "Irreversible loss",
+    "A missing option or stakeholder",
+    "Untested assumptions shared by everyone"
+  ],
+  "criteria": [
+    {
+      "id": "expected-value",
+      "label": "Expected value",
+      "description": "Size of the likely gain, weighted by how probable it is, over the period that matters for this decision.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "strategic-alignment",
+      "label": "Strategic alignment",
+      "description": "How directly the option advances the stated goals and strengthens the intended position.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "description": "Likelihood that this team can carry it out with the skills, technology and time it really has.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "risk-exposure",
+      "label": "Risk exposure",
+      "description": "Likelihood and severity of credible harm or loss, after planned mitigations.",
+      "direction": "cost",
+      "weight": 15
+    },
+    {
+      "id": "reversibility",
+      "label": "Reversibility",
+      "description": "How cheaply and completely the choice can be undone. Easier to undo scores higher.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "opportunity-cost",
+      "label": "Opportunity cost",
+      "description": "Value of the best alternative use of the same people, money and attention that is given up.",
+      "direction": "cost",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "Advisors analyze independently, then debate only the disagreements that could change the result. If the first round is unanimous, dissent argues for the strongest alternative.",
+  "deliverables": [
+    "Recommendation with confidence",
+    "Strongest counterargument and response",
+    "Assumptions and how to test them",
+    "Action plan with a review date"
+  ],
+  "custom": true
+}

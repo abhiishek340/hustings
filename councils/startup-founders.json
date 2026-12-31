@@ -1,0 +1,142 @@
+{
+  "id": "startup-founders",
+  "version": 1,
+  "name": "Startup Founders Council",
+  "purpose": "Company-level choices in an early venture: what to pursue, when to raise, whether to pivot, and how to spend limited founder time.",
+  "domains": ["entrepreneurship", "startup-validation", "finance", "growth", "strategy"],
+  "keywords": [
+    "startup",
+    "founder",
+    "co-founder",
+    "cofounder",
+    "pivot",
+    "fundraise",
+    "fundraising",
+    "raise a round",
+    "seed round",
+    "runway",
+    "bootstrap",
+    "venture capital",
+    "investor",
+    "pre-seed",
+    "mvp",
+    "early stage",
+    "equity split",
+    "burn rate",
+    "accelerator"
+  ],
+  "seats": [
+    {
+      "role": "Demand and problem fit",
+      "candidates": ["product-discovery-lead", "ries-lens", "blakely-lens"],
+      "required": true
+    },
+    {
+      "role": "Cash and survival",
+      "candidates": ["skeptical-cfo", "graham-lens", "horowitz-lens"],
+      "required": true
+    },
+    {
+      "role": "Route to market",
+      "candidates": ["distribution-strategist", "hormozi-alex-lens", "hoffman-lens"],
+      "required": true
+    },
+    {
+      "role": "Dissent",
+      "candidates": ["contrarian", "taleb-lens", "naval-lens"],
+      "required": false
+    },
+    {
+      "role": "Focus and execution",
+      "candidates": ["execution-operator", "wickman-lens", "martell-lens"],
+      "required": false
+    },
+    {
+      "role": "Alternative uses of founder time",
+      "candidates": ["opportunity-cost-analyst", "naval-lens", "bezos-lens"],
+      "required": false
+    },
+    {
+      "role": "First hires and co-founders",
+      "candidates": ["talent-partner", "horowitz-lens", "hormozi-leila-lens"],
+      "required": false
+    },
+    {
+      "role": "Speed and ambition",
+      "candidates": ["hoffman-lens", "musk-lens", "bezos-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 8,
+  "selectionLogic": "Demand, cash and distribution are seated first because each can end a young company alone. Dissent comes fourth. Add team and speed seats when the choice affects hiring or timing. The cash seat stays even when the question looks like product.",
+  "evidenceRequirements": [
+    "Direct evidence of customer behaviour or payment, separated from expressed interest",
+    "Current cash, monthly burn and committed costs",
+    "How the last ten customers or users were acquired"
+  ],
+  "riskPriorities": [
+    "Running out of cash before learning the answer",
+    "Building before demand is shown",
+    "Founder conflict or exhaustion"
+  ],
+  "criteria": [
+    {
+      "id": "market-demand",
+      "label": "Market demand",
+      "description": "Evidence that enough identifiable people have the problem and will pay to solve it.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "financial-sustainability",
+      "label": "Financial sustainability",
+      "description": "Whether the option can be funded through its lowest cash point and support itself afterwards.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "expected-value",
+      "label": "Expected value",
+      "description": "Size of the likely gain, weighted by how probable it is, over the period that matters for this decision.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "learning-value",
+      "label": "Learning value",
+      "description": "How much the option reduces the most important uncertainty, whatever the result.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "distribution-fit",
+      "label": "Distribution fit",
+      "description": "Whether there is a repeatable, affordable way to reach the intended buyers.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "description": "Likelihood that this team can carry it out with the skills, technology and time it really has.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "opportunity-cost",
+      "label": "Opportunity cost",
+      "description": "Value of the best alternative use of the same people, money and attention that is given up.",
+      "direction": "cost",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "Demand and distribution argue first over whether the constraint is the product or the reach. Finance then states the latest date by which the answer must be known. Dissent argues for the option founders are avoiding.",
+  "deliverables": [
+    "Recommendation with the assumption it depends on most",
+    "Cash plan showing the lowest balance",
+    "30-day test of the riskiest belief",
+    "Conditions for pivoting or stopping"
+  ],
+  "custom": false
+}

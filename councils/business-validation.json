@@ -1,0 +1,134 @@
+{
+  "id": "business-validation",
+  "version": 1,
+  "name": "Business Validation Council",
+  "purpose": "Testing whether a business idea deserves more time or money before it is built.",
+  "domains": ["startup-validation", "entrepreneurship", "growth", "finance"],
+  "keywords": [
+    "business idea",
+    "validate",
+    "validation",
+    "idea",
+    "side hustle",
+    "market size",
+    "start a business",
+    "viable",
+    "demand",
+    "target market",
+    "competitors",
+    "landing page test",
+    "pre-order",
+    "prototype",
+    "niche",
+    "new venture",
+    "is it worth"
+  ],
+  "seats": [
+    {
+      "role": "Problem and demand",
+      "candidates": ["product-discovery-lead", "ries-lens", "christensen-lens"],
+      "required": true
+    },
+    {
+      "role": "Doubt about the evidence",
+      "candidates": ["evidence-auditor", "feynman-lens", "graham-lens"],
+      "required": true
+    },
+    {
+      "role": "Reaching buyers",
+      "candidates": ["distribution-strategist", "hormozi-alex-lens", "vaynerchuk-lens"],
+      "required": true
+    },
+    {
+      "role": "Economics of one sale",
+      "candidates": ["unit-economist", "hormozi-alex-lens", "sanchez-lens"],
+      "required": false
+    },
+    {
+      "role": "Test design",
+      "candidates": ["growth-experimenter", "ries-lens", "blakely-lens"],
+      "required": false
+    },
+    {
+      "role": "Dissent",
+      "candidates": ["contrarian", "porter-lens", "munger-lens"],
+      "required": false
+    },
+    {
+      "role": "Competition",
+      "candidates": ["porter-lens", "pricing-strategist", "christensen-lens"],
+      "required": false
+    },
+    {
+      "role": "Founder commitment",
+      "candidates": ["opportunity-cost-analyst", "naval-lens", "martell-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 8,
+  "selectionLogic": "Demand, doubt and reach come first, since most ideas fail one of those checks before cost matters. Economics follows. The dissent seat makes the case for dropping the idea.",
+  "evidenceRequirements": [
+    "Past behaviour or spending by target customers",
+    "Commitments that cost the customer something",
+    "Existing alternatives and their prices",
+    "Cost to reach one qualified buyer"
+  ],
+  "riskPriorities": [
+    "Mistaking politeness for demand",
+    "Building before testing",
+    "A market too small or too costly to reach"
+  ],
+  "criteria": [
+    {
+      "id": "market-demand",
+      "label": "Market demand",
+      "description": "Evidence that enough identifiable people have the problem and will pay to solve it.",
+      "direction": "benefit",
+      "weight": 30
+    },
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "distribution-fit",
+      "label": "Distribution fit",
+      "description": "Whether there is a repeatable, affordable way to reach the intended buyers.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "financial-sustainability",
+      "label": "Financial sustainability",
+      "description": "Whether the option can be funded through its lowest cash point and support itself afterwards.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "learning-value",
+      "label": "Learning value",
+      "description": "How much the option reduces the most important uncertainty, whatever the result.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "opportunity-cost",
+      "label": "Opportunity cost",
+      "description": "Value of the best alternative use of the same people, money and attention that is given up.",
+      "direction": "cost",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "Rank the beliefs the idea depends on, then argue only about the top two. Each advisor must name the cheapest test that could prove them wrong.",
+  "deliverables": [
+    "Proceed, test, reshape or drop verdict",
+    "Riskiest assumption with a test",
+    "Pass and fail thresholds set in advance",
+    "Budget and time limit for validation"
+  ],
+  "custom": false
+}

@@ -1,0 +1,137 @@
+{
+  "id": "crisis-management",
+  "version": 1,
+  "name": "Crisis Management Council",
+  "purpose": "Urgent situations with continuing or imminent harm to people, operations, finances or reputation.",
+  "domains": ["crisis-management", "risk-management", "operations", "brand"],
+  "keywords": [
+    "crisis",
+    "emergency",
+    "outage",
+    "breach",
+    "data leak",
+    "incident",
+    "recall",
+    "lawsuit",
+    "scandal",
+    "backlash",
+    "downtime",
+    "ransomware",
+    "apology",
+    "press",
+    "public statement",
+    "hacked",
+    "safety issue",
+    "urgent",
+    "bad press"
+  ],
+  "seats": [
+    {
+      "role": "Command and containment",
+      "candidates": ["crisis-commander", "grove-lens", "horowitz-lens"],
+      "required": true
+    },
+    {
+      "role": "Doubt about facts and exposure",
+      "candidates": ["security-reviewer", "taleb-lens", "evidence-auditor"],
+      "required": true
+    },
+    {
+      "role": "People affected",
+      "candidates": ["customer-advocate", "ethicist", "bezos-lens"],
+      "required": true
+    },
+    {
+      "role": "Obligations",
+      "candidates": ["regulatory-counsel", "munger-lens", "evidence-auditor"],
+      "required": false
+    },
+    {
+      "role": "Recovery",
+      "candidates": ["reliability-engineer", "execution-operator", "grove-lens"],
+      "required": false
+    },
+    {
+      "role": "Reputation",
+      "candidates": ["brand-steward", "buffett-lens", "jobs-lens"],
+      "required": false
+    },
+    {
+      "role": "Dissent: what gets worse next",
+      "candidates": ["premortem-facilitator", "taleb-lens", "dalio-lens"],
+      "required": false
+    },
+    {
+      "role": "Cash through the crisis",
+      "candidates": ["skeptical-cfo", "horowitz-lens", "graham-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 8,
+  "selectionLogic": "Keep this council small and quick. Three seats cover containment, exposure and those harmed. Add obligations and recovery next. Full debate belongs in the review afterwards and not in the first hours.",
+  "evidenceRequirements": [
+    "Timestamped facts, marked confirmed or suspected",
+    "Number and kind of people affected",
+    "Notice deadlines in law and contract",
+    "Actions already taken"
+  ],
+  "riskPriorities": [
+    "Continuing harm",
+    "A public statement that later proves false",
+    "Missed notification deadlines",
+    "Exhausted responders"
+  ],
+  "criteria": [
+    {
+      "id": "harm-reduction",
+      "label": "Harm reduction",
+      "description": "How quickly and completely the option stops continuing harm and helps those affected.",
+      "direction": "benefit",
+      "weight": 30
+    },
+    {
+      "id": "time-to-impact",
+      "label": "Time to impact",
+      "description": "How soon a meaningful, observable result appears. Faster scores higher.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "trust-preservation",
+      "label": "Trust preservation",
+      "description": "Effect on the confidence of customers, staff, partners and the public.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "description": "Likelihood that this team can carry it out with the skills, technology and time it really has.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "risk-exposure",
+      "label": "Risk exposure",
+      "description": "Likelihood and severity of credible harm or loss, after planned mitigations.",
+      "direction": "cost",
+      "weight": 15
+    },
+    {
+      "id": "reversibility",
+      "label": "Reversibility",
+      "description": "How cheaply and completely the choice can be undone. Easier to undo scores higher.",
+      "direction": "benefit",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "One short round. Containment is agreed before cause is discussed. Disagreements over disclosure are resolved by what will still be true tomorrow and what affected people need now.",
+  "deliverables": [
+    "Actions for the next hour, day and week",
+    "Named commander and roles",
+    "First statement and update schedule",
+    "Review date"
+  ],
+  "custom": false
+}

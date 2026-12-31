@@ -1,0 +1,142 @@
+{
+  "id": "design-review",
+  "version": 1,
+  "name": "Design Review Council",
+  "purpose": "Judging interface, product or visual design directions before they are built or shipped.",
+  "domains": ["product-design", "accessibility", "customer-experience", "brand"],
+  "keywords": [
+    "design",
+    "redesign",
+    "ui",
+    "ux",
+    "interface",
+    "wireframe",
+    "prototype",
+    "mockup",
+    "layout",
+    "navigation",
+    "design system",
+    "usability",
+    "accessibility",
+    "visual design",
+    "typography",
+    "landing page",
+    "mobile layout",
+    "dark mode"
+  ],
+  "seats": [
+    {
+      "role": "Task and flow",
+      "candidates": ["experience-designer", "norman-lens", "rams-lens"],
+      "required": true
+    },
+    {
+      "role": "Access",
+      "candidates": ["accessibility-specialist", "norman-lens", "customer-advocate"],
+      "required": true
+    },
+    {
+      "role": "Dissent and reduction",
+      "candidates": ["contrarian", "rams-lens", "jobs-lens"],
+      "required": true
+    },
+    {
+      "role": "Real users",
+      "candidates": ["customer-advocate", "norman-lens", "christensen-lens"],
+      "required": false
+    },
+    {
+      "role": "Restraint and detail",
+      "candidates": ["rams-lens", "jobs-lens", "brand-steward"],
+      "required": false
+    },
+    {
+      "role": "Recognition",
+      "candidates": ["brand-steward", "jobs-lens", "blakely-lens"],
+      "required": false
+    },
+    {
+      "role": "Build cost",
+      "candidates": ["staff-engineering-manager", "principal-architect", "beck-lens"],
+      "required": false
+    },
+    {
+      "role": "Evidence of effect",
+      "candidates": ["growth-experimenter", "scientific-methodologist", "ries-lens"],
+      "required": false
+    }
+  ],
+  "minSeats": 3,
+  "maxSeats": 8,
+  "selectionLogic": "Flow, access and dissent form the minimum review. The dissent seat argues for removing elements or keeping the present design. Build cost joins when options differ in engineering effort.",
+  "evidenceRequirements": [
+    "Task sessions with people outside the team",
+    "Contrast, keyboard and screen reader checks",
+    "All states, including empty and error",
+    "Usage data for the current design"
+  ],
+  "riskPriorities": [
+    "Blocking disabled users from core tasks",
+    "Breaking habits without enough gain",
+    "Approving an ideal state that rarely occurs"
+  ],
+  "criteria": [
+    {
+      "id": "usability",
+      "label": "Usability",
+      "description": "How easily intended users complete the main task without help or error.",
+      "direction": "benefit",
+      "weight": 25
+    },
+    {
+      "id": "accessibility",
+      "label": "Accessibility",
+      "description": "Whether disabled people can complete the core tasks, judged against a named standard.",
+      "direction": "benefit",
+      "weight": 20
+    },
+    {
+      "id": "customer-value",
+      "label": "Customer value",
+      "description": "How much better off the affected customers are, judged in their own terms.",
+      "direction": "benefit",
+      "weight": 15
+    },
+    {
+      "id": "simplicity",
+      "label": "Simplicity",
+      "description": "How easily buyers, users and staff can understand and explain the option.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "brand-fit",
+      "label": "Brand fit",
+      "description": "Whether the option strengthens what people already recognize and expect.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "feasibility",
+      "label": "Feasibility",
+      "description": "Likelihood that this team can carry it out with the skills, technology and time it really has.",
+      "direction": "benefit",
+      "weight": 10
+    },
+    {
+      "id": "evidence-quality",
+      "label": "Evidence quality",
+      "description": "Strength, independence and relevance of the evidence that the option will work.",
+      "direction": "benefit",
+      "weight": 10
+    }
+  ],
+  "debateStrategy": "Critique is tied to a named task and user, and never to taste alone. Each objection states what would resolve it. Unresolved disputes go to a five-person prototype test.",
+  "deliverables": [
+    "Chosen direction and reasons",
+    "Blocking issues separated from suggestions",
+    "States and access requirements",
+    "Usability test script"
+  ],
+  "custom": false
+}
