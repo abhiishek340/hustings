@@ -1,0 +1,4 @@
+#!/bin/sh
+# Runs the CLI from this repository. `hustings install-skill` writes a version with absolute paths.
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec node "$here/../../../../apps/cli/src/main.ts" "$@"

@@ -1,0 +1,5 @@
+{
+  "permissions": {
+    "allow": ["mcp__hustings__brief", "mcp__hustings__submit"]
+  }
+}
