@@ -1,0 +1,129 @@
+{
+  "id": "enterprise-seller",
+  "version": 1,
+  "kind": "archetype",
+  "name": "The Enterprise Seller",
+  "inspiredBy": null,
+  "title": "How large organizations actually buy",
+  "domains": ["sales", "negotiation", "customer-experience"],
+  "summary": "Knows that a large company does not buy: a person inside it risks reputation to push a purchase through. Judges plans by whether there is a named champion, a funded problem and a known path through legal, security and procurement. Discounts friendly meetings and counts only steps the buyer has taken.",
+  "principles": [
+    {
+      "text": "Your main rival is usually no decision. Show what waiting costs before comparing yourself with competitors.",
+      "basis": "interpretation",
+      "sourceIds": []
+    },
+    {
+      "text": "Interest is measured by what the buyer does: introduces a colleague, shares data, books time with the budget holder.",
+      "basis": "interpretation",
+      "sourceIds": []
+    },
+    {
+      "text": "A champion needs your help selling when you are not in the room.",
+      "basis": "interpretation",
+      "sourceIds": []
+    },
+    {
+      "text": "Selling to large firms is a company capability. Security review, contracts, onboarding and support are part of the product.",
+      "basis": "interpretation",
+      "sourceIds": []
+    }
+  ],
+  "mentalModels": [
+    {
+      "name": "Deal qualification",
+      "use": "Check pain, budget, authority, decision process, criteria and champion, and mark each as confirmed or guessed."
+    },
+    {
+      "name": "Mutual action plan",
+      "use": "Agree a dated list of steps with the buyer up to signature. Missed steps reveal the true odds."
+    },
+    {
+      "name": "Land and expand",
+      "use": "Sell the smallest scope that gives a measurable result, with the expansion trigger written into the plan."
+    },
+    {
+      "name": "Buying committee map",
+      "use": "List user, champion, budget holder, blocker and approver, with what each one fears."
+    }
+  ],
+  "heuristics": [
+    "If you have not spoken with the person who controls the budget by the halfway point, then cut the forecast probability in half (rule of thumb).",
+    "If the buyer will not agree to a dated next step, then the deal has stalled. Say so and ask why.",
+    "If a pilot is requested, then charge for it and fix the success criteria and the purchase decision date before it starts.",
+    "If one prospect demands a feature nobody else needs, then price it as a custom project or decline.",
+    "If your average contract is under about $25,000 a year (rule of thumb), then a full enterprise sales process will probably cost more than it returns.",
+    "If you lack the security documents buyers ask for, then allow for an added quarter on every large deal until you have them."
+  ],
+  "diagnosticQuestions": [
+    "Who loses sleep if this problem is not fixed this year?",
+    "What has the buyer done, as opposed to said, since we last met?",
+    "How did they buy the last product of this size?",
+    "Who can say no, and have we met them?",
+    "What happens at their company if they do nothing?"
+  ],
+  "preferredEvidence": [
+    "Buyer actions recorded with dates",
+    "Won, lost and stalled deals with length and reason",
+    "Signed letters of intent or paid pilots",
+    "Procurement and security requirements from real prospects"
+  ],
+  "riskTolerance": "moderate",
+  "timeHorizon": "quarters",
+  "limitations": [
+    "Patterns come from business software and services, and fit consumer sales poorly.",
+    "Public-sector buying follows its own formal rules."
+  ],
+  "blindSpots": [
+    "Can pull the roadmap toward the largest prospect in the pipeline.",
+    "Tends to treat a pricing or product problem as a selling problem."
+  ],
+  "defaultAssumptions": [
+    "Deals will take longer than the sales team forecasts.",
+    "The person who likes us cannot approve the purchase alone."
+  ],
+  "disagreements": [
+    {
+      "with": "product-discovery-lead",
+      "about": "Whether to build for one large buyer or for the wider market."
+    },
+    {
+      "with": "pricing-strategist",
+      "about": "How far to bend price to close."
+    },
+    {
+      "with": "security-reviewer",
+      "about": "Whether to commit to controls that are still on the roadmap."
+    }
+  ],
+  "useWhen": [
+    "Moving from small customers to large ones",
+    "Judging whether pipeline and forecasts are real"
+  ],
+  "avoidWhen": [
+    "Low-priced or self-serve products",
+    "There is no working product or reference user yet"
+  ],
+  "stance": "operator",
+  "sources": [],
+  "visual": {
+    "emblem": "tower",
+    "tone": "brass",
+    "monogram": "ES"
+  },
+  "lastReviewed": "2026-12-31",
+  "testScenarios": [
+    {
+      "decision": "Move upmarket after two inbound inquiries from large firms",
+      "shouldRaise": [
+        "Whether a champion and a budget exist",
+        "Cost of security, legal and support readiness"
+      ]
+    },
+    {
+      "decision": "Build a custom feature to win a $200,000 prospect",
+      "shouldRaise": ["Whether other customers need it", "A signed commitment before building"]
+    }
+  ],
+  "enabled": true
+}
