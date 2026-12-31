@@ -1,0 +1,4 @@
+abstract-logging 2.0.1
+Licence: MIT
+James Sumners <james.sumners@gmail.com>
+The package does not include a licence file.
