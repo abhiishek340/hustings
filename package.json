@@ -1,0 +1,48 @@
+{
+  "name": "hustings-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bring one decision. Hear every side. Leave with a plan.",
+  "license": "MIT",
+  "author": "Abhishek Yadav",
+  "type": "module",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node scripts/start.ts",
+    "dev": "node scripts/dev.ts",
+    "demo": "node scripts/start.ts --demo",
+    "doctor": "node apps/cli/src/main.ts doctor",
+    "cli": "node apps/cli/src/main.ts",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p apps/web/tsconfig.json --noEmit",
+    "build": "node scripts/build.ts",
+    "examples": "node scripts/build-examples.ts",
+    "evals": "node evals/run.ts",
+    "check": "pnpm typecheck && pnpm lint && pnpm test && pnpm build"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@hustings/core": "workspace:*",
+    "@hustings/engine": "workspace:*",
+    "@hustings/server": "workspace:*",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "^8.79.0",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  }
+}
