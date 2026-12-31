@@ -1,0 +1,23 @@
+name: Bug
+description: Something does not work as documented
+body:
+  - type: textarea
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw. Remove anything private.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Output of the doctor command
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Mode
+      options:
+        - Claude Code
+        - API provider
+        - Recorded example
+        - Not sure

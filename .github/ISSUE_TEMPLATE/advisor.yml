@@ -1,0 +1,13 @@
+name: Advisor or council
+description: Suggest or correct a profile
+body:
+  - type: textarea
+    attributes:
+      label: What should change
+      description: For a new advisor, say which decision it would see differently from the existing ones.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Sources
+      description: Links to primary work, if the profile draws on someone's published ideas.
